@@ -1,28 +1,25 @@
-# Drift — Desktop Media Queue Demo
+# Drift — Media Engine
 
-A standalone, offline portfolio demonstration based on the scope of Ibrahim Adel's private project. The demo is newly implemented and uses fictional data; it is not a copy of the production repository.
+A desktop software project by Ibrahim Adel, built with Electron, React, TypeScript, SQLite and native processing tools.
 
-## Try the demo
+[**Explore the original application screenshots ↗**](https://ebrahimadel1.github.io/drift-media-demo/)
 
-Open `index.html` in a modern browser. No dependencies, keys or accounts are needed.
+The visual tour shows the actual application screens (queue and download history). It is not a browser downloader or a replacement for the desktop application.
 
-## Demonstrated workflow
+## Original product scope
 
-Simulate fictional media queue jobs, progress, pause/resume, cancellation, completed history and settings including theme and parallel jobs.
+- Media inspection and format selection
+- Queue management and job history
+- Desktop preferences and local storage
+- Companion browser extension
+- Native media processing
 
-## Original project stack
+## Engineering
 
-Electron, React, TypeScript, Drizzle ORM and SQLite.
+The private original repository contains the desktop application, extension, configuration and release history. Source publication is pending a security review, including historical commits and release assets.
 
-## Demo architecture
+The screenshots omit personal download titles and local paths. Use media only where you own it or have permission to process it.
 
-```mermaid
-flowchart LR
-  UI[Browser interface] --> State[In-memory state]
-  State --> Rules[Demo workflow rules]
-  Rules --> UI
-```
+## Run the showcase locally
 
-## Scope and privacy
-
-No network access, actual media extraction, filesystem writes, native IPC or encryption. The original desktop app remains private. No confidential configuration, Git history, customer data or production credentials are included. Refreshing the page resets the demo.
+Open `index.html` in a browser. Switch screenshots and click to enlarge. No backend or credentials are required.
